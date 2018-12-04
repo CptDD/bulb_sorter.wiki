@@ -11,7 +11,6 @@ The demo assumes that you have all the required components necessary for ROS, Ba
 * Install the required components
   * [ROS](http://wiki.ros.org/indigo/Installation/Ubuntu)
   * [Gazebo](http://sdk.rethinkrobotics.com/wiki/Simulator_Installation)
-  * [http://sdk.rethinkrobotics.com/wiki/MoveIt_Tutorial](MoveIt!)
   * [Baxter dependencies](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup)
 
 * You have to create a catkin workspace using:
