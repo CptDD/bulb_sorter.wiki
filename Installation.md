@@ -17,7 +17,10 @@ The demo assumes that you have all the required components necessary for ROS, Ba
 * You have to create a catkin workspace using:
 
     mkdir -p name_for_ws/src
+
     cd name_for_ws/src
+
     catkin_init_workspace
+
 
 * Follow the steps from 1) 
